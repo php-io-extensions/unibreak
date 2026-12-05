@@ -1,0 +1,66 @@
+{
+    "name": "php-io-extensions/unibreak",
+    "type": "php-ext",
+    "description": "1:1 PHP bindings of libunibreak: Unicode line, word and grapheme breaking",
+    "keywords": [
+        "libunibreak",
+        "unicode",
+        "line-breaking",
+        "php-ext"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Project Saturn Studios, LLC",
+            "email": "info@projectsaturnstudios.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.4"
+    },
+    "require-dev": {
+        "pestphp/pest": "^4.0",
+        "ext-posi": "*"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "0.11.x-dev"
+        },
+        "venusian": {
+            "system": {
+                "apt": {
+                    "depends": [
+                        "libunibreak6"
+                    ]
+                },
+                "brew": {
+                    "build": [
+                        "libunibreak"
+                    ]
+                }
+            }
+        }
+    },
+    "php-ext": {
+        "extension-name": "unibreak",
+        "priority": 30,
+        "support-zts": true,
+        "support-nts": true,
+        "os-families": [
+            "linux",
+            "darwin"
+        ],
+        "configure-options": [
+            {
+                "name": "enable-unibreak",
+                "description": "Enable the unibreak extension",
+                "needs-value": false
+            }
+        ]
+    }
+}

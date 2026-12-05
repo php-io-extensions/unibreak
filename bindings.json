@@ -1,0 +1,15 @@
+{
+  "symbols": {},
+  "glue": {},
+  "helpers": {
+    "marshal": ["phpub_text", "phpub_index"],
+    "translate": []
+  },
+  "sites": {
+    "unibreak-text-length": {"kind": "refusal", "outcome": 1, "probe": "tests/Probes/TextLengthTest.php"},
+    "unibreak-next-index": {"kind": "refusal", "outcome": 2, "probe": "tests/Probes/NextIndexTest.php"}
+  },
+  "typemap": {
+    "char*": ["int"]
+  }
+}
